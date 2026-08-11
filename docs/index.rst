@@ -349,8 +349,6 @@ Users should explore antivirus scanning, malware detection, system optimization,
 Read Also:
 --------------
 
-Here’s the `.rst` format with your requested keywords hyperlinked:
-
 `PC Matic Login <https://pcmatics-pcmaticaccount.readthedocs-hosted.com/>`_
 
 `PC Matic Login Account <https://pcmaticaccount.my.site.com/>`_
